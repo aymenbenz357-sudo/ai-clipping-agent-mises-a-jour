@@ -1,10 +1,9 @@
 {
-  "version": "0.14.1",
-  "file": "ai-clipping-agent-0.14.1.zip",
-  "sha256": "2ae280cf96352811f8b463394779d5569c6986aa55bf375f45dc85348dce47ba",
+  "version": "0.14.2",
+  "file": "ai-clipping-agent-0.14.2.zip",
+  "sha256": "52218225b1a3b0de6eb9ead01ad5b761ac69d9fa0d0a0b8e30c5501083ad1828",
   "base": 1,
   "notes": [
-    "Première mise à jour en ligne.",
-    "Logo net à toutes les tailles."
+    "Atelier vidéo : plus de preuve à donner pour ajouter une vidéo. Cochez seulement « J'ai le droit d'utiliser cette vidéo »."
   ]
 }
