@@ -1,9 +1,11 @@
 {
-  "version": "0.14.2",
-  "file": "ai-clipping-agent-0.14.2.zip",
-  "sha256": "52218225b1a3b0de6eb9ead01ad5b761ac69d9fa0d0a0b8e30c5501083ad1828",
+  "version": "0.14.3",
+  "file": "ai-clipping-agent-0.14.3.zip",
+  "sha256": "eb65454364a612f75af6101b87e0b29b3081c05d93c2bba2cc4185eca818e226",
   "base": 1,
   "notes": [
-    "Atelier vidéo : plus de preuve à donner pour ajouter une vidéo. Cochez seulement « J'ai le droit d'utiliser cette vidéo »."
+    "Une campagne ajoutée à la main et lue sur Content Rewards n'apparaît plus deux fois.",
+    "SSundee n'est plus classée en musique.",
+    "Atelier vidéo : plus de preuve à donner pour ajouter une vidéo."
   ]
 }
